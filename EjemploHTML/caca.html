@@ -1,42 +1,127 @@
 <!DOCTYPE html>
 <html lang="es">
-	<head>
-		<link rel="stylesheet" href="style.css">	<!-- esto "linkea" el estilo con la hoja correspondiente-->
-		<script src="script.js" defer></script>		<!-- para tener los SCRIPTS en otro archivo, como con el CSS-->
-		<h1>
-			Hola, esto es un título
-		</h1>
-		<h3>
-			Esto es otro título
-		</h3>
-	</head>
-	<body>
-		<p>
-		Y esto es un párrafo dentro el cuerpo.
-		</p>
-		<div>
-			<mi-saludo></mi-saludo>					<!-- esto es la llamada a un componente-->
-		</div>
-	</body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículum Vitae - David Silva Pavez</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <h1>
+        David Silva Pavez
+    </h1>
+    <h3>
+        Desarrollador | Ingeniería Civil en Informática y Telecomunicaciones
+    </h3>
+	<img src="OIP.webp" class="foto-perfil">
+</head>
+
+<body>
+
+    <section>
+        <h2>Información Personal</h2>
+        <p><strong>Ubicación:</strong> Santiago, Puente Alto, Chile</p>
+        <p><strong>Teléfono:</strong> +56 9 5695 3434</p>
+        <p><strong>Email:</strong> daspgd55@gmail.com</p>
+        <p><strong>Fecha de nacimiento:</strong> 17/02/2003</p>
+        <p><strong>Nacionalidad:</strong> Chilena</p>
+        <p><strong>Idiomas:</strong> Español nativo, Inglés C1 (Avanzado)</p>
+    </section>
+
+    <section>
+        <h2>Perfil Profesional</h2>
+        <p>
+            Desarrollador con experiencia en modernización de plataformas web,
+            automatización y soporte técnico. Destaca por su rápido aprendizaje,
+            comunicación efectiva, adaptabilidad tecnológica y trabajo bajo metodologías profesionales.
+        </p>
+        <p>
+            Posee un perfil investigativo, racional y analítico, con fuerte capacidad
+            de autoevaluación y mejora continua. Busca aportar valor en proyectos
+            de ingeniería de software, automatización y desarrollo web.
+        </p>
+    </section>
+
+    <section>
+        <h2>Conocimientos Técnicos</h2>
+        <ul>
+            <li>Python (Avanzado)</li>
+            <li>JavaScript, PHP, C, R (Intermedio)</li>
+            <li>SQL, MongoDB</li>
+            <li>Node.js, React, TypeScript (Intermedio)</li>
+            <li>Automatización: Make (Integromat), Bizagi</li>
+            <li>Excel (Intermedio)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Experiencia Laboral</h2>
+
+        <h3>Ayudante de Profesor</h3>
+        <p><strong>Universidad Finis Terrae - Departamento de Ingeniería</strong></p>
+        <p><strong>Periodo:</strong> Marzo 2025 - Diciembre 2025</p>
+        <p>Apoyo a profesor y estudiantes en la asignatura de Inferencia Estadística.</p>
+
+        <h3>Desarrollador Programador</h3>
+        <p><strong>Superintendencia de Pensiones - Departamento de Desarrollo de Sistemas</strong></p>
+        <p><strong>Periodo:</strong> Enero 2025 - Febrero 2025</p>
+        <p>
+            Actualización y modernización del sistema “Gestión de Desafiliaciones”.
+            Corrección de funciones obsoletas en PHP, compatibilidad con nuevas versiones,
+            optimización backend/frontend y manejo de codificación de caracteres.
+        </p>
+
+        <h3>Call Center</h3>
+        <p><strong>Universidad Finis Terrae - Departamento de Admisión</strong></p>
+        <p><strong>Periodo:</strong> Diciembre 2022 - Enero 2024</p>
+        <p>
+            Atención a postulantes, coordinación de información y soporte general en admisiones.
+        </p>
+    </section>
+
+    <section>
+        <h2>Educación</h2>
+        <p><strong>Carrera:</strong> Ingeniería Civil en Informática y Telecomunicaciones</p>
+        <p><strong>Institución:</strong> Universidad Finis Terrae</p>
+        <p><strong>Periodo:</strong> 2021 - Actualmente</p>
+        <p><strong>Dirección:</strong> Av. Pedro de Valdivia 1509, Providencia, Región Metropolitana</p>
+    </section>
+
+    <section>
+        <h2>Hobbies e Intereses</h2>
+        <ul>
+            <li>Voleibol</li>
+            <li>Filosofía</li>
+            <li>Películas y Series</li>
+            <li>Canto</li>
+            <li>Investigación</li>
+        </ul>
+    </section>
+
+    <div>
+        <mi-saludo></mi-saludo>
+    </div>
+
+</body>
 </html>
 
 <script>
-	// Crear la lógica (Javascript)
-	class MiComponente extends HTMLElement {
-		connectedCallback() {
-			this.innerHTML = `<p>Hola, esto es un componente!</p>`;
-		}
-	}
+    // Crear la lógica (Javascript)
+    class MiComponente extends HTMLElement {
+        connectedCallback() {
+            this.innerHTML = `<p>Bienvenido al currículum web de David Silva Pavez.</p>`;
+        }
+    }
 
-	// Registrar la lógica (debe tener "-" en vez de espacios)
-	customElements.define('mi-saludo', MiComponente);
+    // Registrar componente
+    customElements.define('mi-saludo', MiComponente);
 
-	// Usar funciones
-	function mensaje() {
-		alert("Hola, soy el JavaScript interno!");
-	}
+    // Función opcional
+    function mensaje() {
+        alert("Currículum cargado correctamente.");
+    }
 
-	// Escribir en consola
-	console.log("Muchas cosas!");
+    // Consola
+    console.log("CV de David Silva Pavez cargado.");
 
 </script>
